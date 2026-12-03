@@ -1310,6 +1310,16 @@
     "loudnessDb": 0.79
   },
   {
+    "videoId": "Pq7eP2XsZgY",
+    "title": "私は、わたしの事が好き。 猫汰つな",
+    "artistName": "猫汰つな / Nekota Tsuna",
+    "artistSlug": "nekota-tsuna",
+    "thumbnail": "https://i.ytimg.com/vi/Pq7eP2XsZgY/maxresdefault.jpg",
+    "addedAt": "2026-12-03",
+    "artistAvatarUrl": "https://static-cdn.jtvnw.net/jtv_user_pictures/2b2ded97-6695-4306-a55c-79bcd753d190-profile_image-150x150.png",
+    "loudnessDb": 5.36
+  },
+  {
     "videoId": "PunIZNQf8Pc",
     "title": "翡翠のまち",
     "artistName": "猫汰つな / Nekota Tsuna",
@@ -1615,6 +1625,16 @@
     "artistAvatarUrl": "https://static-cdn.jtvnw.net/jtv_user_pictures/bb25e9c0-e515-4d08-a719-fab528efac57-profile_image-150x150.png",
     "loudnessDb": 4.55,
     "addedAt": "2026-09-29"
+  },
+  {
+    "videoId": "JJQjDVh9ch0",
+    "title": "IRIS OUT - 米津玄師",
+    "artistName": "空澄セナ -Asumi Sena-",
+    "artistSlug": "asumi-sena",
+    "thumbnail": "https://i.ytimg.com/vi/JJQjDVh9ch0/maxresdefault.jpg",
+    "addedAt": "2026-12-03",
+    "artistAvatarUrl": "https://static-cdn.jtvnw.net/jtv_user_pictures/bb25e9c0-e515-4d08-a719-fab528efac57-profile_image-150x150.png",
+    "loudnessDb": 6.32
   },
   {
     "videoId": "QcRtMGfgF1s",
